@@ -9,7 +9,7 @@ redirect_from:
 
 ## About Me
 
-I am Yubing Li, a fourth-year Ph.D. student at the School of Information and Intelligent Science in the Donghua University. I am currently conducting visiting research at Nanyang Technological University (NTU) and the Institute for Infocomm Research (I2R) in the A*STAR, under the supervision of Principal Scientist [Dr. Xulei Yang](https://dawdleryang.github.io/) and Senior Scientist [Dr. Xun Xu](https://alex-xun-xu.github.io/).
+I am Yubing Li, a fourth-year Ph.D. student at the School of Information and Intelligent Science in the Donghua University. I am currently conducting visiting research at Nanyang Technological University (NTU) and the Institute for Advanced Intelligence and Computing (IAIC) in the A*STAR, under the supervision of Principal Scientist [Dr. Xulei Yang](https://dawdleryang.github.io/) and Senior Scientist [Dr. Xun Xu](https://alex-xun-xu.github.io/).
 
 ## Research
 
