@@ -179,8 +179,9 @@
 
   a {
     display: block;
-    margin: 0 1rem;
-    padding: 0.5rem 0;
+    margin: 0 0.75rem;
+    padding: 0.4rem 0;
+    font-size: 0.9rem;
     color: var(--global-masthead-link-color);
     text-decoration: none;
 
@@ -274,7 +275,7 @@
     a {
       margin: 0;
       padding: 10px 20px;
-      font-size: $type-size-5;
+      font-size: $type-size-6;
 
       &:hover {
         color: var(--global-masthead-link-color-hover);
