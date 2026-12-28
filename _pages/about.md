@@ -60,4 +60,4 @@ My long-term vision is to advance AI beyond pattern recognition toward a genuine
 
 - **Reviewer**
 
-TIP,TMM, TNNLS, TCSVT, TAFFC, INFFUS, etc.
+TIP, TMM, TNNLS, TCSVT, TAFFC, INFFUS, PR, etc.
